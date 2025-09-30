@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relove: The Future of Second-Hand E-commerce</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FEFDFB;
+        }
+        .text-coral { color: #FF4E50; }
+        .text-orange { color: #FC913A; }
+        .text-yellow { color: #F9D423; }
+        .bg-coral { background-color: #FF4E50; }
+        .bg-orange { background-color: #FC913A; }
+        .bg-yellow { background-color: #F9D423; }
+        .border-coral { border-color: #FF4E50; }
+        
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 450px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: -0.625rem;
+            transform: translateY(-50%);
+            width: 1.25rem;
+            height: 1.25rem;
+            border-radius: 50%;
+            background-color: #FC913A;
+            border: 4px solid #FEFDFB;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+    <header class="text-center p-8 md:p-12 bg-white">
+        <h1 class="text-4xl md:text-6xl font-black text-coral">Relove</h1>
+        <p class="text-xl md:text-2xl mt-2 text-gray-600">A Modern Marketplace for Second-Hand Goods</p>
+    </header>
+
+    <main class="container mx-auto p-4 md:p-8">
+
+        <section id="introduction" class="text-center my-12">
+            <h2 class="text-3xl font-bold mb-4">The Circular Economy is Booming</h2>
+            <p class="max-w-3xl mx-auto text-gray-600 mb-8">The second-hand market is experiencing explosive growth as consumers seek sustainable and affordable options. However, the market is fragmented and often lacks the trust and security of traditional retail. Relove is built to solve this.</p>
+            <div class="bg-white rounded-lg shadow-lg p-8 inline-block">
+                <p class="text-lg text-gray-700">The Global Second-Hand Apparel Market is Projected to Reach</p>
+                <p class="text-7xl font-black text-coral my-2">$350 Billion</p>
+                <p class="text-lg text-gray-700">by 2028</p>
+            </div>
+        </section>
+        
+        <section id="features" class="my-16">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold">A Platform Built on Trust and Simplicity</h2>
+                <p class="max-w-3xl mx-auto text-gray-600 mt-2">Relove introduces a suite of core features designed to overcome the key challenges of the second-hand market, creating a secure and seamless experience for both buyers and sellers.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <p class="text-5xl mb-3">🛡️</p>
+                    <h3 class="text-xl font-bold mb-2">Verified Profiles</h3>
+                    <p class="text-gray-600">Secure sign-up and public profiles with transaction history build a foundation of trust and transparency.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <p class="text-5xl mb-3">⭐</p>
+                    <h3 class="text-xl font-bold mb-2">Two-Way Ratings</h3>
+                    <p class="text-gray-600">A comprehensive review system holds both buyers and sellers accountable, fostering a respectful community.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <p class="text-5xl mb-3">💳</p>
+                    <h3 class="text-xl font-bold mb-2">Secure Payments</h3>
+                    <p class="text-gray-600">Integration with trusted gateways like Stripe protects financial information and guarantees payments.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <p class="text-5xl mb-3">🔍</p>
+                    <h3 class="text-xl font-bold mb-2">Robust Search</h3>
+                    <p class="text-gray-600">Advanced filters for category, condition, price, and location make finding the perfect item effortless.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <p class="text-5xl mb-3">💬</p>
+                    <h3 class="text-xl font-bold mb-2">Integrated Chat</h3>
+                    <p class="text-gray-600">A secure, in-app messaging system allows for clear and direct communication without sharing personal details.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <p class="text-5xl mb-3">📦</p>
+                    <h3 class="text-xl font-bold mb-2">Dynamic Listings</h3>
+                    <p class="text-gray-600">Sellers can create detailed listings with multiple photos and clear condition ratings, ensuring buyers know what to expect.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="categories" class="my-16">
+             <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div class="text-center md:text-left">
+                    <h2 class="text-3xl font-bold mb-4">A Diverse & Thriving Marketplace</h2>
+                    <p class="text-gray-600 mb-4">Relove is home to a wide variety of second-hand treasures. While our marketplace supports numerous categories, our initial user data indicates a strong concentration in a few key areas, demonstrating a vibrant community of fashion lovers and tech enthusiasts.</p>
+                    <p class="text-gray-600">This donut chart illustrates the distribution of active listings across our most popular categories. Fashion items, including clothing and accessories, represent the largest segment, highlighting the massive potential in sustainable style.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-center text-xl font-bold mb-4">Active Listings by Category</h3>
+                    <div class="chart-container">
+                        <canvas id="categoryChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="onboarding" class="my-16">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold">Getting Started is Easy</h2>
+                <p class="max-w-3xl mx-auto text-gray-600 mt-2">We've designed distinct, straightforward paths for buyers and sellers to ensure a frictionless onboarding experience. In just a few steps, you can join our community and start discovering or selling pre-loved goods.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-md">
+                    <h3 class="text-2xl font-bold text-center text-orange mb-6">The Buyer's Journey</h3>
+                    <div class="flex flex-col items-center space-y-4">
+                        <div class="w-full bg-gray-50 p-4 rounded-lg text-center"><strong>Step 1:</strong> Sign Up for an Account</div>
+                        <div class="text-2xl text-gray-400">↓</div>
+                        <div class="w-full bg-gray-50 p-4 rounded-lg text-center"><strong>Step 2:</strong> Browse & Filter Listings</div>
+                        <div class="text-2xl text-gray-400">↓</div>
+                        <div class="w-full bg-gray-50 p-4 rounded-lg text-center"><strong>Step 3:</strong> Chat with Seller for Details</div>
+                        <div class="text-2xl text-gray-400">↓</div>
+                        <div class="w-full bg-gray-50 p-4 rounded-lg text-center"><strong>Step 4:</strong> Pay Securely via App</div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-md">
+                    <h3 class="text-2xl font-bold text-center text-coral mb-6">The Seller's Journey</h3>
+                    <div class="flex flex-col items-center space-y-4">
+                        <div class="w-full bg-gray-50 p-4 rounded-lg text-center"><strong>Step 1:</strong> Create a Seller Profile</div>
+                        <div class="text-2xl text-gray-400">↓</div>
+                        <div class="w-full bg-gray-50 p-4 rounded-lg text-center"><strong>Step 2:</strong> Create a Detailed Listing</div>
+                        <div class="text-2xl text-gray-400">↓</div>
+                        <div class="w-full bg-gray-50 p-4 rounded-lg text-center"><strong>Step 3:</strong> Respond to Buyer Inquiries</div>
+                        <div class="text-2xl text-gray-400">↓</div>
+                        <div class="w-full bg-gray-50 p-4 rounded-lg text-center"><strong>Step 4:</strong> Receive Payment After Sale</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="future" class="my-16">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold">The Road Ahead for Relove</h2>
+                <p class="max-w-3xl mx-auto text-gray-600 mt-2">Our mission to build the ultimate second-hand marketplace is just beginning. We have an exciting roadmap of features designed to add even more value and convenience for our growing community.</p>
+            </div>
+            <div class="relative pl-6 border-l-4 border-orange">
+                <div class="relative timeline-item pl-8 pb-8">
+                    <h4 class="text-xl font-bold">Integrated Shipping</h4>
+                    <p class="text-gray-600">Partner with courier services to offer automated shipping label generation and package tracking directly within the app.</p>
+                </div>
+                <div class="relative timeline-item pl-8 pb-8">
+                    <h4 class="text-xl font-bold">Verified Seller Program</h4>
+                    <p class="text-gray-600">Introduce a premium program for trusted, high-volume sellers, offering them a "verified" badge and enhanced tools.</p>
+                </div>
+                <div class="relative timeline-item pl-8 pb-8">
+                    <h4 class="text-xl font-bold">Auction System</h4>
+                    <p class="text-gray-600">Implement an optional auction format for listings, allowing for dynamic pricing and creating excitement for unique items.</p>
+                </div>
+                <div class="relative timeline-item pl-8">
+                    <h4 class="text-xl font-bold">Community Forums</h4>
+                    <p class="text-gray-600">Launch dedicated forums for users to discuss sustainable living, share finds, and connect with other members.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="tech-stack" class="my-16">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold">Powered by Modern Technology</h2>
+                <p class="max-w-3xl mx-auto text-gray-600 mt-2">Relove is built on a robust, scalable, and real-time technology stack to ensure a fast, reliable, and secure experience.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-bold border-b-2 border-coral pb-2 mb-4">Frontend</h3>
+                    <p class="text-lg">React</p>
+                    <p class="text-gray-500">For a dynamic UI</p>
+                    <p class="text-lg mt-2">Tailwind CSS</p>
+                    <p class="text-gray-500">For responsive design</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-bold border-b-2 border-orange pb-2 mb-4">Backend</h3>
+                    <p class="text-lg">Node.js</p>
+                    <p class="text-gray-500">For server-side logic</p>
+                    <p class="text-lg mt-2">Express.js</p>
+                    <p class="text-gray-500">For API management</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-bold border-b-2 border-yellow pb-2 mb-4">Database & Cloud</h3>
+                    <p class="text-lg">Google Cloud Firestore</p>
+                    <p class="text-gray-500">For real-time data</p>
+                    <p class="text-lg mt-2">Firebase</p>
+                    <p class="text-gray-500">For hosting & auth</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white text-center p-6 mt-12">
+        <p>&copy; 2025 Relove. Join the movement towards a more sustainable future.</p>
+    </footer>
+
+    <script>
+        function wrapLabels(label, maxWidth) {
+            const words = label.split(' ');
+            const lines = [];
+            let currentLine = '';
+            words.forEach(word => {
+                const testLine = currentLine.length === 0 ? word : currentLine + ' ' + word;
+                if (testLine.length > maxWidth) {
+                    lines.push(currentLine);
+                    currentLine = word;
+                } else {
+                    currentLine = testLine;
+                }
+            });
+            lines.push(currentLine);
+            return lines;
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            const ctx = document.getElementById('categoryChart').getContext('2d');
+            new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Fashion', 'Electronics', 'Home & Garden', 'Collectibles', 'Books & Media'],
+                    datasets: [{
+                        label: 'Listings',
+                        data: [45, 25, 15, 10, 5],
+                        backgroundColor: [
+                            '#FF4E50',
+                            '#FC913A',
+                            '#F9D423',
+                            '#EDE574',
+                            '#E1F5C4'
+                        ],
+                        borderColor: '#FEFDFB',
+                        borderWidth: 4,
+                        hoverOffset: 10
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                            labels: {
+                                padding: 20,
+                                font: {
+                                    size: 14
+                                }
+                            }
+                        },
+                        tooltip: {
+                            callbacks: {
+                                title: function(tooltipItems) {
+                                    const item = tooltipItems[0];
+                                    let label = item.chart.data.labels[item.dataIndex];
+                                    if (Array.isArray(label)) {
+                                      return label.join(' ');
+                                    } else {
+                                      return label;
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    cutout: '60%'
+                }
+            });
+        });
+    </script>
+</body>
+</html>
